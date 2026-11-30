@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="1000" height="140" role="img" aria-label="Footer: building toward AI Solutions Architect"><defs>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a38"/><stop offset="1" stop-color="#0d1430"/></linearGradient>
+</defs><rect width="1000" height="140" rx="14" fill="#0b1020"/>
+<path fill="#38bdf8" fill-opacity="0.25" d="M0 80 Q250 40 500 80 T1000 80 V140 H0Z"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 80 Q250 40 500 80 T1000 80 V140 H0Z;M0 80 Q250 120 500 80 T1000 80 V140 H0Z;M0 80 Q250 40 500 80 T1000 80 V140 H0Z"/></path>
+<path fill="#a78bfa" fill-opacity="0.25" d="M0 90 Q250 130 500 90 T1000 90 V140 H0Z"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 90 Q250 130 500 90 T1000 90 V140 H0Z;M0 90 Q250 50 500 90 T1000 90 V140 H0Z;M0 90 Q250 130 500 90 T1000 90 V140 H0Z"/></path>
+<text x="500" y="58" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Building toward AI Solutions Architect</text>
+<text x="500" y="84" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="14" fill="#94a3b8">one decision, one system, one verified result at a time</text></svg>
