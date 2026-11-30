@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="How I approach agentic systems: requirements, architecture, agents, evaluation and guardrails, human review, with a feedback loop">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="250" rx="14" fill="#0b1020"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="30" y="70" width="150" height="76" rx="10" fill="#111a38" stroke="url(#accent)" stroke-width="1.5"/>
+      <text x="105" y="103" font-size="17" font-weight="700" fill="#f8fafc">Requirements</text>
+      <text x="105" y="126" font-size="13" fill="#94a3b8">business value</text>
+    </g>
+    <g>
+      <rect x="215" y="70" width="150" height="76" rx="10" fill="#111a38" stroke="url(#accent)" stroke-width="1.5"/>
+      <text x="290" y="103" font-size="17" font-weight="700" fill="#f8fafc">Architecture</text>
+      <text x="290" y="126" font-size="13" fill="#94a3b8">ADRs · trade-offs</text>
+    </g>
+    <g>
+      <rect x="400" y="70" width="150" height="76" rx="10" fill="#111a38" stroke="url(#accent)" stroke-width="1.5"/>
+      <text x="475" y="103" font-size="17" font-weight="700" fill="#f8fafc">Agents</text>
+      <text x="475" y="126" font-size="13" fill="#94a3b8">coordinated work</text>
+    </g>
+    <g>
+      <rect x="585" y="70" width="190" height="76" rx="10" fill="#111a38" stroke="url(#accent)" stroke-width="1.5"/>
+      <text x="680" y="103" font-size="17" font-weight="700" fill="#f8fafc">Evals + Guardrails</text>
+      <text x="680" y="126" font-size="13" fill="#94a3b8">tests · security · quality</text>
+    </g>
+    <g>
+      <rect x="810" y="70" width="160" height="76" rx="10" fill="#111a38" stroke="url(#accent)" stroke-width="1.5"/>
+      <text x="890" y="103" font-size="17" font-weight="700" fill="#f8fafc">Human review</text>
+      <text x="890" y="126" font-size="13" fill="#94a3b8">verifiable results</text>
+    </g>
+  </g>
+  <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)" stroke-dasharray="5 5">
+    <path d="M182 108 H212"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M367 108 H397"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M552 108 H582"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M777 108 H807"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M680 150 V200 H475 V150" stroke="#a78bfa">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="577" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a78bfa" text-anchor="middle">feedback loop: failed evals send work back to the agents</text>
+  <text x="500" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#cbd5e1" text-anchor="middle">How I approach agentic systems</text>
+</svg>

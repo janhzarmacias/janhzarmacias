@@ -1,31 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Janhzar Macias - AI Solutions Architect in the making">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Janhzar Macias - AI Solutions Architect in the making">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#16204a"/>
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="1" stop-color="#151f4a"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="1" stop-color="#a78bfa"/>
+      <animate attributeName="x1" values="0;0.4;0" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="reveal">
+      <rect x="60" y="195" width="640" height="40">
+        <animate attributeName="width" values="0;640;640;0" keyTimes="0;0.45;0.9;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
   </defs>
-  <rect width="1000" height="280" rx="14" fill="url(#bg)"/>
-  <!-- network motif -->
-  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
-    <path d="M690 60 L780 110 L870 70 L930 150 L850 210 L760 190 L690 60"/>
-    <path d="M780 110 L760 190"/>
-    <path d="M870 70 L850 210"/>
-    <path d="M930 150 L780 110"/>
+  <rect width="1000" height="300" rx="14" fill="url(#bg)"/>
+  <circle cx="820" cy="150" r="190" fill="url(#glow)"/>
+
+  <!-- network -->
+  <g stroke="url(#accent)" stroke-width="1.6" fill="none" stroke-opacity="0.55" stroke-dasharray="6 8">
+    <path d="M690 60 L780 115 L880 70 L940 160 L850 225 L750 195 L690 60">
+      <animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M780 115 L750 195 M880 70 L850 225 M940 160 L780 115">
+      <animate attributeName="stroke-dashoffset" values="0;56" dur="4s" repeatCount="indefinite"/>
+    </path>
   </g>
   <g fill="url(#accent)">
-    <circle cx="690" cy="60" r="7"/>
-    <circle cx="780" cy="110" r="10"/>
-    <circle cx="870" cy="70" r="7"/>
-    <circle cx="930" cy="150" r="9"/>
-    <circle cx="850" cy="210" r="7"/>
-    <circle cx="760" cy="190" r="8"/>
+    <circle cx="690" cy="60" r="7"><animate attributeName="r" values="7;10;7" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="115" r="11"><animate attributeName="r" values="11;15;11" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="70" r="7"><animate attributeName="r" values="7;10;7" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="160" r="9"><animate attributeName="r" values="9;12;9" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="225" r="7"><animate attributeName="r" values="7;10;7" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="750" cy="195" r="8"><animate attributeName="r" values="8;11;8" dur="2.8s" repeatCount="indefinite"/></circle>
   </g>
-  <text x="60" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#f8fafc">Janhzar Macias</text>
-  <text x="60" y="185" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="url(#accent)">AI Solutions Architect in the making</text>
-  <text x="60" y="230" font-family="Consolas, Menlo, monospace" font-size="18" fill="#94a3b8">agentic systems · software architecture · applied AI</text>
+
+  <text x="60" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#f8fafc">Janhzar Macias</text>
+  <text x="60" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="url(#accent)">AI Solutions Architect in the making</text>
+
+  <g clip-path="url(#reveal)">
+    <text x="60" y="222" font-family="Consolas, Menlo, monospace" font-size="19" fill="#94a3b8">agentic systems · software architecture · applied AI</text>
+  </g>
+  <rect x="60" y="235" width="120" height="3" rx="1.5" fill="url(#accent)">
+    <animate attributeName="width" values="120;300;120" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="60" y="275" font-family="Consolas, Menlo, monospace" font-size="15" fill="#64748b">NTT DATA · AI Center of Excellence · Quito, Ecuador</text>
 </svg>
