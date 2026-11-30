@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Janhzar Macias - AI Solutions Architect in the making" width="100%"/>
+  <img src="assets/banner.svg" alt="Janhzar Daniel Macias Garcia - AI Solutions Architect in the making" width="100%"/>
 </p>
 
 <p align="center">
@@ -25,6 +25,18 @@ Designing AI-assisted engineering systems that are efficient **without sacrifici
 <p align="center">
   <img src="assets/approach.svg" alt="How I approach agentic systems: requirements, architecture, agents, evals and guardrails, human review" width="100%"/>
 </p>
+
+## 🎯 Focus areas
+
+| 🧠 Applied AI | 🏗️ Architecture | ⚙️ Engineering |
+|---|---|---|
+| Agentic solutions, agent coordination, quality evaluation | Resilience, security, maintainability, technical decision-making | Backend, microservices, databases, incident analysis |
+
+## 📈 Currently working toward
+
+- Anthropic Claude architecture certifications (Architect Foundations and Professional)
+- Deepening data and platform design for AI solutions
+- Publishing architecture case studies on agentic systems
 
 ## 🛠️ Toolbox
 
