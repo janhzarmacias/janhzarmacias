@@ -10,8 +10,9 @@
 
 - 🧠 Engineer in the **AI Center of Excellence at NTT DATA**, working on agentic engineering solutions
 - 🏗️ Focused on **software and AI architecture**: resilience, security, maintainability and clear trade-offs
-- ⚙️ Backend and microservices background in enterprise environments
+- ⚙️ Python, Java and Spring Boot background: microservices, REST APIs, RAG pipelines and agent workflows
 - 🎓 Software Engineering at **Escuela Politécnica Nacional (EPN)**, Quito, Ecuador
+- 🌎 Spanish (native) · English (C1) · French (A2)
 - 🎯 Building toward **AI Solutions Architect**
 
 <img src="assets/h-journey.svg" alt="The journey" width="100%"/>
@@ -41,7 +42,7 @@ Designing AI-assisted engineering systems that are efficient **without sacrifici
 <img src="assets/h-tools.svg" alt="Toolbox" width="100%"/>
 
 <p align="center">
-  <img alt="Tech stack" src="https://skillicons.dev/icons?i=azure,github,githubactions,git,docker,java,spring,postgres,vscode&perline=9"/>
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=python,java,cpp,nodejs,spring,azure,git,github&perline=8"/>
 </p>
 
 <img src="assets/h-stats.svg" alt="GitHub activity" width="100%"/>
