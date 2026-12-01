@@ -57,7 +57,7 @@ Designing AI-assisted engineering systems that are efficient **without sacrifici
 
 <img src="assets/h-contact.svg" alt="Let's talk" width="100%"/>
 
-Interested in AI architecture or agentic engineering? Open an issue or reach out on LinkedIn.
+Interested in AI architecture or agentic engineering? Open an issue or reach out on [LinkedIn](https://www.linkedin.com/in/janhzar-daniel-macias-garcia/).
 
 <p align="center">
   <img src="assets/footer.svg" alt="Building toward AI Solutions Architect" width="100%"/>
