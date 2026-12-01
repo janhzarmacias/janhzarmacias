@@ -53,7 +53,13 @@ Designing AI-assisted engineering systems that are efficient **without sacrifici
 
 <img src="assets/h-projects.svg" alt="Featured projects" width="100%"/>
 
-> 🔧 Architecture case studies and agentic-systems experiments are on the way. Stay tuned.
+<a href="https://github.com/janhzarmacias/Agent-Gateway">
+  <img src="assets/project-agent-gateway.svg" alt="Agent Gateway: policy, human approval, budgets and tamper-evident audit between AI agents and their tools" width="100%"/>
+</a>
+
+**[Agent Gateway](https://github.com/janhzarmacias/Agent-Gateway)** is a reference architecture with working code for governing AI agents in production: default-deny permissions, risk-based human approval, a kill switch, cost budgets and a tamper-evident audit trail. It ships with ADRs, a threat model and a mapping to Microsoft's AI agent governance guidance.
+
+More architecture case studies and agentic-systems experiments are on the way.
 
 <img src="assets/h-contact.svg" alt="Let's talk" width="100%"/>
 
